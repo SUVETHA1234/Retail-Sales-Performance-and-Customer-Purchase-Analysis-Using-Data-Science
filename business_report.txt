@@ -1,0 +1,17 @@
+Retail Sales Performance and Customer Purchase Analysis Report
+
+This report summarizes the findings obtained from retail sales data analysis.
+
+Key Findings:
+
+1. Electronics products generated the highest sales revenue among all categories.
+
+2. Customers aged between 25 and 35 showed strong purchasing behavior.
+
+3. Metro cities such as Chennai, Bangalore, and Mumbai contributed significantly to total sales.
+
+4. Fashion products showed high transaction frequency but lower revenue contribution.
+
+5. Customer demographic analysis revealed strong interest in electronics products among working-age customers.
+
+The project demonstrates how data science techniques can be applied in real-world retail business analysis to improve decision-making and identify customer trends.
